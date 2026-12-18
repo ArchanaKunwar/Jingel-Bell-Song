@@ -9,6 +9,11 @@ A Christmas track built in Strudel (https://strudel.cc), combining a piano-only 
 
 ---
 
+Here's what the code looks like when its running:
+![Project Screenshot](Jingel-Bell.png)
+
+---
+
 ## How to run
 
 1. Open strudel.cc
