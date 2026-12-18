@@ -45,3 +45,8 @@ The 4-bar harmonic loop cycles under the 13-bar piano sections, so the chord pro
 Gain staging was tuned so the piano stays upfront (bass at 0.75, handbells at 0.55 in section 1)
 
 ---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE) — see the LICENSE.md file for details. 
+
