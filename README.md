@@ -1,6 +1,6 @@
 # Jingle Bells — Strudel Remix
 
-A Christmas track built in Strudel (https://strudel.cc), combining a piano-only Jingle Bells arrangement with a layered "Christmas vibe" loop (sleighbells, bass, steinway chords, celesta, handbells).
+A Christmas track built in Strudel (https://strudel.cc), combining a piano-only Jingle Bells arrangement with a layered "Christmas vibe" loop.
 
 ---
 
